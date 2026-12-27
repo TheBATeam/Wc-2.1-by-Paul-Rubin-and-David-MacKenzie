@@ -1,7 +1,7 @@
 @Echo off
 cls
 
-Title WC 2.1 - Demo - www.thebateam.org
+Title WC 2.1 - Demo - https://batch-man.com
 Set "Path=%Path%;%cd%;%cd%\files"
 Color 0a
 Echo. Demo File 'byte' count...
